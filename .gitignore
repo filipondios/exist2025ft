@@ -1,3 +1,8 @@
-env/
+data/
+__marimo__/
+2021 EXIST/
+2022 EXIST/
+2023 EXIST/
+2024 EXIST/
 2025 EXIST/
-results/
+.venv
